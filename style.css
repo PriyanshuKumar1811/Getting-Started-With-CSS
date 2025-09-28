@@ -1,0 +1,16 @@
+body {
+    background-color: lightgrey;
+    background-image: url('./images/img3.jpg');
+}
+
+h2 {
+    color: brown;
+    text-align: center;
+    text-decoration: underline;
+}
+
+p {
+    color: chocolate;
+    font-size: 20px;
+    font-family: monospace;
+}

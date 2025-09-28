@@ -1,0 +1,97 @@
+Stylesheet : are used to apply style in our webpage (look and feel)
+
+Types of Styles
+---------------
+
+    --> Inline
+    --> Internal (embedded)
+    --> External (css)
+
+        syntax:
+                selector{property:value}
+                eg: h1{color: red;}
+
+
+Types of Selectors
+------------------
+
+    1. Element Selector:
+    --------------------
+
+        h1{color: red;}
+
+    2. Universal Selector:
+    ----------------------
+
+        --> It will apply for whole page.
+
+            *{
+                margin: 0px;
+                padding: 0px;
+            }
+
+    3. Class Selector:
+    ------------------
+
+        --> Define with dot(.) sign with class name and call in any tag with class attribute.
+
+            eg:
+                .error{
+                    color: red;
+                }
+
+                <p class="error">Paragraph Text</p>
+
+    4. Id selector:
+    --------------- 
+    
+        --> For unique style define with hash(#) sign with id name and call in any tag with id attribute.
+
+            eg:
+                #header {
+                    color: red;
+                }
+                
+                <div id="header">Paragraph Text</div>
+        
+
+--> Inline style : It defines with style attribute in any tag.
+        eg:
+            <p style="color: red;">Paragraph Text</p>
+
+--> Internal style : Defines in head section with style tag.
+        eg:
+            <style>
+                ---
+            </style>
+
+--> External Style (css) : Cascading Style Sheet.
+
+        --> We can create a .css file and define the style and call in any page with link tag.
+
+            eg:
+                style.css
+                    ----
+                home.html
+                    <link rel="stylesheet" href="./style.css"/>
+
+
+--> Boxmodel(margin, border, padding, content)
+    ------------------------------------------
+
+        width
+        height
+        margin  :   Outside the border
+                    eg:
+                        margin:10px 20px 0px 30px; (top right bottom left)
+                        margin:10px 20px; (10px : top and bottom) (20px : right and left)
+                        margin-top:20px;
+
+        padding :   Inside the border
+                    eg:
+                        padding:10px 20px 0px 30px; (top right bottom left)
+                        padding:10px 20px; (10px : top and bottom) (20px : right and left)
+                        padding-top:20px;
+
+        border  :
+        display :   inline | block | inline-block | none
